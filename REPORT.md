@@ -102,7 +102,7 @@ Since the prompt is after AI ran a smoke test in CARC without any detailed infor
 
 ## Appendix A. AI interaction log (AI-Use Disclosure)
 
-Tools: Claude Code (Anthropic), desktop app, with shell access to my laptop and to USC CARC via SSH; ChatGPT (OpenAI) for one review of the draft (row 11). Prompts are quoted verbatim. Pasted material (the assignment file, the class paper list, an external review) is described, not reproduced.
+Tools: Claude Code (Anthropic), desktop app, with shell access to my laptop and to USC CARC via SSH; ChatGPT (OpenAI) for one review of the draft. Prompts are quoted verbatim. Pasted material (the assignment file, the class paper list, an external review) is described, not reproduced.
 
 | # | Date | Prompt (verbatim) | What the AI did · what I checked |
 |-|---|----------|----------|
