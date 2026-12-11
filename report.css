@@ -1,0 +1,16 @@
+@page { size: Letter; margin: 0.75in 0.8in; }
+body { font-family: "Times New Roman", Georgia, serif; font-size: 10.5pt; line-height: 1.25; max-width: none; margin: 0; }
+h1.title { font-size: 15pt; margin: 0 0 2pt; } p.subtitle, p.date { margin: 0; font-size: 10.5pt; }
+header { margin-bottom: 10pt; }
+h2 { font-size: 12.5pt; margin: 12pt 0 4pt; } p { margin: 0 0 6pt; } ol, ul { margin: 0 0 5pt; padding-left: 18pt; } li { margin: 0 0 1pt; }
+table { border-collapse: collapse; font-size: 9.5pt; margin: 4pt 0 8pt; } th, td { border: 1px solid #999; padding: 2pt 5pt; vertical-align: top; }
+pre { font-size: 8.5pt; background: #f4f4f4; padding: 5pt; margin: 4pt 0 8pt; white-space: pre-wrap; } code { font-size: 9pt; }
+blockquote { margin: 4pt 14pt; color: #333; font-style: italic; }
+h2#references { page-break-before: auto; }
+@page { @bottom-center { content: counter(page); font-family: "Times New Roman", serif; font-size: 9pt; } }
+tr, pre, blockquote { break-inside: avoid; }
+h2 { break-after: avoid; }
+.newpage { break-before: page; }
+p:has(+ pre) { break-after: avoid; }
+table { width: 100%; table-layout: fixed; }
+td code { overflow-wrap: anywhere; }

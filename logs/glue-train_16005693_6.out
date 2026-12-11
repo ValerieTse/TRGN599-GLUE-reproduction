@@ -1,0 +1,118 @@
+Wed Dec  9 23:35:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla P100-PCIE-16GB           On  |   00000000:07:00.0 Off |                    0 |
+| N/A   27C    P0             25W /  250W |       0MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/models/nn.py:10: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml
+[INFO] fit_SCGLUE: Pretraining SCGLUE model...
+[INFO] autodevice: Using GPU 0 as computation device.
+[INFO] SCGLUEModel: Setting `graph_batch_size` = 27025
+[INFO] SCGLUEModel: Setting `max_epochs` = 186
+[INFO] SCGLUEModel: Setting `patience` = 16
+[INFO] SCGLUEModel: Setting `reduce_lr_patience` = 8
+[INFO] SCGLUETrainer: Using training directory: "work/glue_seed6/pretrain"
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/torch/distributions/negative_binomial.py:97: UserWarning: Specified kernel cache directory could not be created! This disables kernel caching. Specified directory is /home1/jingyux/.cache/torch/kernels. This warning will appear only once per process. (Triggered internally at  /home/conda/feedstock_root/build_artifacts/pytorch-recipe_1650981443388/work/aten/src/ATen/native/cuda/jit_utils.cpp:858.)
+  log_normalization = (-torch.lgamma(self.total_count + value) + torch.lgamma(1. + value) +
+[INFO] SCGLUETrainer: [Epoch 10] train={'g_nll': 0.447, 'g_kl': 0.005, 'g_elbo': 0.452, 'x_rna_nll': 0.166, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.172, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.041, 'dsc_loss': 0.692, 'vae_loss': 0.231, 'gen_loss': 0.196}, val={'g_nll': 0.446, 'g_kl': 0.005, 'g_elbo': 0.451, 'x_rna_nll': 0.163, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.169, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.696, 'vae_loss': 0.227, 'gen_loss': 0.192}, 5.6s elapsed
+[INFO] SCGLUETrainer: [Epoch 20] train={'g_nll': 0.431, 'g_kl': 0.004, 'g_elbo': 0.435, 'x_rna_nll': 0.163, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.169, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.226, 'gen_loss': 0.192}, val={'g_nll': 0.43, 'g_kl': 0.004, 'g_elbo': 0.434, 'x_rna_nll': 0.161, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.167, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.693, 'vae_loss': 0.223, 'gen_loss': 0.189}, 5.0s elapsed
+[INFO] SCGLUETrainer: [Epoch 30] train={'g_nll': 0.423, 'g_kl': 0.004, 'g_elbo': 0.427, 'x_rna_nll': 0.162, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.168, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.225, 'gen_loss': 0.191}, val={'g_nll': 0.422, 'g_kl': 0.004, 'g_elbo': 0.426, 'x_rna_nll': 0.16, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.695, 'vae_loss': 0.222, 'gen_loss': 0.187}, 5.8s elapsed
+[INFO] SCGLUETrainer: [Epoch 40] train={'g_nll': 0.419, 'g_kl': 0.004, 'g_elbo': 0.423, 'x_rna_nll': 0.162, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.168, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.224, 'gen_loss': 0.19}, val={'g_nll': 0.42, 'g_kl': 0.004, 'g_elbo': 0.423, 'x_rna_nll': 0.161, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.167, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.694, 'vae_loss': 0.223, 'gen_loss': 0.188}, 5.0s elapsed
+[INFO] SCGLUETrainer: [Epoch 50] train={'g_nll': 0.416, 'g_kl': 0.004, 'g_elbo': 0.42, 'x_rna_nll': 0.162, 'x_rna_kl': 0.006, 'x_rna_elbo': 0.167, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.224, 'gen_loss': 0.189}, val={'g_nll': 0.415, 'g_kl': 0.004, 'g_elbo': 0.419, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.038, 'dsc_loss': 0.694, 'vae_loss': 0.221, 'gen_loss': 0.186}, 4.9s elapsed
+Epoch 00055: reducing learning rate of group 0 to 2.0000e-04.
+Epoch 00055: reducing learning rate of group 0 to 2.0000e-04.
+[INFO] LRScheduler: Learning rate reduction: step 1
+[INFO] SCGLUETrainer: [Epoch 60] train={'g_nll': 0.414, 'g_kl': 0.004, 'g_elbo': 0.417, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.222, 'gen_loss': 0.188}, val={'g_nll': 0.413, 'g_kl': 0.004, 'g_elbo': 0.416, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.038, 'dsc_loss': 0.693, 'vae_loss': 0.221, 'gen_loss': 0.186}, 5.3s elapsed
+[INFO] SCGLUETrainer: [Epoch 70] train={'g_nll': 0.413, 'g_kl': 0.004, 'g_elbo': 0.417, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.223, 'gen_loss': 0.188}, val={'g_nll': 0.414, 'g_kl': 0.004, 'g_elbo': 0.417, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.693, 'vae_loss': 0.221, 'gen_loss': 0.186}, 5.7s elapsed
+[INFO] SCGLUETrainer: [Epoch 80] train={'g_nll': 0.413, 'g_kl': 0.004, 'g_elbo': 0.417, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.167, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.223, 'gen_loss': 0.188}, val={'g_nll': 0.414, 'g_kl': 0.004, 'g_elbo': 0.417, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.693, 'vae_loss': 0.221, 'gen_loss': 0.186}, 4.7s elapsed
+Epoch 00081: reducing learning rate of group 0 to 2.0000e-05.
+Epoch 00081: reducing learning rate of group 0 to 2.0000e-05.
+[INFO] LRScheduler: Learning rate reduction: step 2
+2026-12-09 23:47:08,096 ignite.handlers.early_stopping.EarlyStopping INFO: EarlyStopping: Stop training
+[INFO] EarlyStopping: Restoring checkpoint "88"...
+[INFO] EarlyStopping: Restoring checkpoint "88"...
+[INFO] fit_SCGLUE: Estimating balancing weight...
+[INFO] estimate_balancing_weight: Clustering cells...
+[INFO] estimate_balancing_weight: Matching clusters...
+[INFO] estimate_balancing_weight: Matching array shape = (17, 15)...
+[INFO] estimate_balancing_weight: Estimating balancing weight...
+[INFO] fit_SCGLUE: Fine-tuning SCGLUE model...
+[INFO] SCGLUEModel: Setting `graph_batch_size` = 27025
+[INFO] SCGLUEModel: Setting `align_burnin` = 31
+[INFO] SCGLUEModel: Setting `max_epochs` = 186
+[INFO] SCGLUEModel: Setting `patience` = 16
+[INFO] SCGLUEModel: Setting `reduce_lr_patience` = 8
+[INFO] SCGLUETrainer: Using training directory: "work/glue_seed6/fine-tune"
+[INFO] SCGLUETrainer: [Epoch 10] train={'g_nll': 0.412, 'g_kl': 0.003, 'g_elbo': 0.415, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.167, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.691, 'vae_loss': 0.223, 'gen_loss': 0.189}, val={'g_nll': 0.412, 'g_kl': 0.003, 'g_elbo': 0.416, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.038, 'dsc_loss': 0.694, 'vae_loss': 0.22, 'gen_loss': 0.186}, 6.5s elapsed
+[INFO] SCGLUETrainer: [Epoch 20] train={'g_nll': 0.411, 'g_kl': 0.003, 'g_elbo': 0.414, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.692, 'vae_loss': 0.222, 'gen_loss': 0.188}, val={'g_nll': 0.411, 'g_kl': 0.003, 'g_elbo': 0.414, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.683, 'vae_loss': 0.22, 'gen_loss': 0.186}, 5.5s elapsed
+[INFO] SCGLUETrainer: [Epoch 30] train={'g_nll': 0.41, 'g_kl': 0.003, 'g_elbo': 0.413, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.04, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.693, 'vae_loss': 0.223, 'gen_loss': 0.188}, val={'g_nll': 0.41, 'g_kl': 0.003, 'g_elbo': 0.413, 'x_rna_nll': 0.159, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.164, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.699, 'vae_loss': 0.22, 'gen_loss': 0.185}, 5.8s elapsed
+[INFO] SCGLUETrainer: [Epoch 40] train={'g_nll': 0.41, 'g_kl': 0.003, 'g_elbo': 0.413, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.69, 'vae_loss': 0.223, 'gen_loss': 0.188}, val={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.413, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.692, 'vae_loss': 0.221, 'gen_loss': 0.186}, 5.6s elapsed
+[INFO] SCGLUETrainer: [Epoch 50] train={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.413, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.69, 'vae_loss': 0.223, 'gen_loss': 0.188}, val={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.412, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.038, 'dsc_loss': 0.696, 'vae_loss': 0.22, 'gen_loss': 0.185}, 5.2s elapsed
+Epoch 00055: reducing learning rate of group 0 to 2.0000e-04.
+Epoch 00055: reducing learning rate of group 0 to 2.0000e-04.
+[INFO] LRScheduler: Learning rate reduction: step 1
+[INFO] SCGLUETrainer: [Epoch 60] train={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.412, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.698, 'vae_loss': 0.221, 'gen_loss': 0.186}, val={'g_nll': 0.408, 'g_kl': 0.003, 'g_elbo': 0.411, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.038, 'dsc_loss': 0.688, 'vae_loss': 0.22, 'gen_loss': 0.186}, 5.0s elapsed
+[INFO] SCGLUETrainer: [Epoch 70] train={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.412, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.69, 'vae_loss': 0.222, 'gen_loss': 0.187}, val={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.412, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.164, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.039, 'dsc_loss': 0.7, 'vae_loss': 0.22, 'gen_loss': 0.185}, 5.2s elapsed
+[INFO] SCGLUETrainer: [Epoch 80] train={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.412, 'x_rna_nll': 0.161, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.166, 'x_atac_nll': 0.039, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.04, 'dsc_loss': 0.688, 'vae_loss': 0.222, 'gen_loss': 0.188}, val={'g_nll': 0.409, 'g_kl': 0.003, 'g_elbo': 0.412, 'x_rna_nll': 0.16, 'x_rna_kl': 0.005, 'x_rna_elbo': 0.165, 'x_atac_nll': 0.038, 'x_atac_kl': 0.0, 'x_atac_elbo': 0.038, 'dsc_loss': 0.702, 'vae_loss': 0.22, 'gen_loss': 0.185}, 4.4s elapsed
+Epoch 00081: reducing learning rate of group 0 to 2.0000e-05.
+Epoch 00081: reducing learning rate of group 0 to 2.0000e-05.
+[INFO] LRScheduler: Learning rate reduction: step 2
+2026-12-09 23:56:36,371 ignite.handlers.early_stopping.EarlyStopping INFO: EarlyStopping: Stop training
+[INFO] EarlyStopping: Restoring checkpoint "88"...
+[INFO] EarlyStopping: Restoring checkpoint "88"...
+[INFO] get_metacells: Clustering metacells...
+[WARNING] get_metacells: `faiss` is not installed, using `sklearn` instead... This might be slow with a large number of cells. Consider installing `faiss` following the guide from https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
+[INFO] get_metacells: Aggregating metacells...
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+[INFO] metacell_corr: Computing correlation on 10 common metacells...
+[INFO] get_metacells: Clustering metacells...
+[WARNING] get_metacells: `faiss` is not installed, using `sklearn` instead... This might be slow with a large number of cells. Consider installing `faiss` following the guide from https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
+[INFO] get_metacells: Aggregating metacells...
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+[INFO] metacell_corr: Computing correlation on 20 common metacells...
+[INFO] get_metacells: Clustering metacells...
+[WARNING] get_metacells: `faiss` is not installed, using `sklearn` instead... This might be slow with a large number of cells. Consider installing `faiss` following the guide from https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
+[INFO] get_metacells: Aggregating metacells...
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+[INFO] metacell_corr: Computing correlation on 50 common metacells...
+[INFO] get_metacells: Clustering metacells...
+[WARNING] get_metacells: `faiss` is not installed, using `sklearn` instead... This might be slow with a large number of cells. Consider installing `faiss` following the guide from https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
+[INFO] get_metacells: Aggregating metacells...
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+[INFO] metacell_corr: Computing correlation on 100 common metacells...
+[INFO] get_metacells: Clustering metacells...
+[WARNING] get_metacells: `faiss` is not installed, using `sklearn` instead... This might be slow with a large number of cells. Consider installing `faiss` following the guide from https://github.com/facebookresearch/faiss/blob/main/INSTALL.md
+[INFO] get_metacells: Aggregating metacells...
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+/scratch1/jingyux/conda_envs/glue/lib/python3.10/site-packages/scglue/data.py:195: FutureWarning: X.dtype being converted to np.float32 from float64. In the next version of anndata (0.9) conversion will not be automatic. Pass dtype explicitly to avoid this warning. Pass `AnnData(X, dtype=X.dtype, ...)` to get the future behavour.
+  return AnnData(
+[INFO] metacell_corr: Computing correlation on 200 common metacells...
+{"seed": 6, "n_cells": 9190, "foscttm": 0.037399110307011575, "gpu": "Tesla P100-PCIE-16GB"}
