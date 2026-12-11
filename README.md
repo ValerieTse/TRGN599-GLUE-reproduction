@@ -31,4 +31,4 @@ This only checks that the pipeline runs. Don't compare its FOSCTTM with the pape
 
 This run is 0.0022 higher (+6.3%; Welch t = 5.8, df ≈ 11). The ranking holds: GLUE stays 3.4× better than the published second-best method (CCA anchor, 0.1269), against 3.6× in the paper. Per-seed values are in `results/per_seed.csv`; job logs are in `logs/`.
 
-See `PLAN.md` for deviations and `prompt_log.md` for the AI-use log.
+See `PLAN.md` for deviations and `REPORT.md` for the full report.
